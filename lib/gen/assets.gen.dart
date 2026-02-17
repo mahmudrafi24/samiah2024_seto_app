@@ -44,6 +44,9 @@ class $AssetsIconsGen {
   /// File path: assets/icons/addPhoto.svg
   String get addPhoto => 'assets/icons/addPhoto.svg';
 
+  /// File path: assets/icons/arrow-left-Icon.svg
+  String get arrowLeftIcon => 'assets/icons/arrow-left-Icon.svg';
+
   /// File path: assets/icons/arrow-right-Icon.svg
   String get arrowRightIcon => 'assets/icons/arrow-right-Icon.svg';
 
@@ -71,6 +74,7 @@ class $AssetsIconsGen {
     transportIcons,
     travelIcons,
     addPhoto,
+    arrowLeftIcon,
     arrowRightIcon,
     foodDiningIcons,
     googleLogo,

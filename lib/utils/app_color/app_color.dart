@@ -8,6 +8,10 @@ class AppColor {
   static LinearGradient buttonColor = LinearGradient(
     colors: [Color(0xFFEE757C), Color(0xFFF3A886)],
   );
+  static LinearGradient linearGradientColor = LinearGradient(
+    colors: [Color(0xFFEE757C), Color(0xFFF3A886)],
+  );
+  static Color headlineColor = Color(0xFFF3A886);
   static Color bgColor = Color(0xFFFFFFFF);
   static Color primaryTextColor = Color(0xFF020202);
   static Color successColor = Color(0xFF22C55E);

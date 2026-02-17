@@ -1,7 +1,9 @@
 import 'package:core_kit/core_kit.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
+import 'package:setoapp/gen/assets.gen.dart';
 import 'package:setoapp/utils/app_themedata/app_themedata.dart';
 
 import 'core/api_endpoints/api_endpoints.dart';
@@ -44,9 +46,10 @@ class MyApp extends StatelessWidget {
           back: () {
             Get.back();
           },
+          // passwordObscureIcon: PasswordObscureIcon(show: , hide: hide),
           designSize: const Size(428, 926),
           imageBaseUrl: ApiEndpoints.imageUrl,
-          backButton: Icon(Icons.arrow_back_ios, color: Colors.red),
+          backButton: SvgPicture.asset(Assets.icons.arrowLeftIcon),
           dioServiceConfig: DioServiceConfig(
             baseUrl: ApiEndpoints.baseUrl,
             refreshTokenEndpoint: ApiEndpoints.refreshToken,
